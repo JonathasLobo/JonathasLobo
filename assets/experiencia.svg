@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="Experiência: Catálise, Cloud Infrastructure Analyst / SRE (out/2026 – atual); GRN Digital Solutions, Fundador e líder técnico (mar/2021 – atual); Agência Luna Comunica, Full Stack Developer (mar – out/2026); Doctoralia Brasil, Analista de TI (dez/2021 – out/2025)">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="Experience: Catálise, Cloud Infrastructure Analyst / SRE (Oct 2026 – present); GRN Digital Solutions, Founder and Technical Lead (Mar 2021 – present); Agência Luna Comunica, Full Stack Developer (Mar – Oct 2026); Doctoralia Brasil, IT Analyst (Dec 2021 – Oct 2025)">
 <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b33"/></linearGradient>
 <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
 <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x="1" y="1" width="898" height="468" rx="16" fill="url(#g)" stroke="#30363d"/>
-<text x="32" y="46" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="26" fill="#e6edf3" font-weight="700">Experiência</text>
+<text x="32" y="46" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="26" fill="#e6edf3" font-weight="700">Experience</text>
 <rect x="32" y="58" width="48" height="4" rx="2" fill="#22d3ee"/>
 <path d="M48 104V410" stroke="#30363d" stroke-width="2"/>
 <circle cx="48" cy="104" r="8" fill="#0d1117" stroke="#60a5fa" stroke-width="3"/><text x="76" y="110" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="21" fill="#e6edf3" font-weight="700">Catálise</text>
-<text x="868" y="110" font-family="Consolas,'SFMono-Regular',Menlo,monospace" font-size="16" fill="#9da7b3" text-anchor="end">out/2026 – atual</text>
+<text x="868" y="110" font-family="Consolas,'SFMono-Regular',Menlo,monospace" font-size="16" fill="#9da7b3" text-anchor="end">Oct 2026 – present</text>
 <text x="76" y="136" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" fill="#a78bfa" >Cloud Infrastructure Analyst / SRE</text>
-<text x="76" y="160" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="16" fill="#9da7b3" >AWS, VPS, confiabilidade e Microsoft 365</text>
+<text x="76" y="160" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="16" fill="#9da7b3" >AWS, VPS, reliability and Microsoft 365</text>
 <circle cx="48" cy="198" r="8" fill="#0d1117" stroke="#60a5fa" stroke-width="3"/><text x="76" y="204" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="21" fill="#e6edf3" font-weight="700">GRN Digital Solutions</text>
-<text x="868" y="204" font-family="Consolas,'SFMono-Regular',Menlo,monospace" font-size="16" fill="#9da7b3" text-anchor="end">mar/2021 – atual</text>
-<text x="76" y="230" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" fill="#a78bfa" >Fundador e líder técnico</text>
-<text x="76" y="254" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="16" fill="#9da7b3" >Arquitetura, APIs, integrações e mentoria</text>
+<text x="868" y="204" font-family="Consolas,'SFMono-Regular',Menlo,monospace" font-size="16" fill="#9da7b3" text-anchor="end">Mar 2021 – present</text>
+<text x="76" y="230" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" fill="#a78bfa" >Founder and Technical Lead</text>
+<text x="76" y="254" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="16" fill="#9da7b3" >Architecture, APIs, integrations and mentoring</text>
 <circle cx="48" cy="292" r="8" fill="#0d1117" stroke="#60a5fa" stroke-width="3"/><text x="76" y="298" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="21" fill="#e6edf3" font-weight="700">Agência Luna Comunica</text>
-<text x="868" y="298" font-family="Consolas,'SFMono-Regular',Menlo,monospace" font-size="16" fill="#9da7b3" text-anchor="end">mar – out/2026</text>
+<text x="868" y="298" font-family="Consolas,'SFMono-Regular',Menlo,monospace" font-size="16" fill="#9da7b3" text-anchor="end">Mar – Oct 2026</text>
 <text x="76" y="324" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" fill="#a78bfa" >Full Stack Developer</text>
-<text x="76" y="348" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="16" fill="#9da7b3" >Liderança de ERP/CRM e migração para PostgreSQL</text>
+<text x="76" y="348" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="16" fill="#9da7b3" >Led an ERP/CRM and its migration to PostgreSQL</text>
 <circle cx="48" cy="386" r="8" fill="#0d1117" stroke="#60a5fa" stroke-width="3"/><text x="76" y="392" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="21" fill="#e6edf3" font-weight="700">Doctoralia Brasil</text>
-<text x="868" y="392" font-family="Consolas,'SFMono-Regular',Menlo,monospace" font-size="16" fill="#9da7b3" text-anchor="end">dez/2021 – out/2025</text>
-<text x="76" y="418" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" fill="#a78bfa" >Analista de TI</text>
-<text x="76" y="442" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="16" fill="#9da7b3" >Automações, bot no Slack, intranet e IAM</text>
+<text x="868" y="392" font-family="Consolas,'SFMono-Regular',Menlo,monospace" font-size="16" fill="#9da7b3" text-anchor="end">Dec 2021 – Oct 2025</text>
+<text x="76" y="418" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" fill="#a78bfa" >IT Analyst</text>
+<text x="76" y="442" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="16" fill="#9da7b3" >Automations, Slack bot, intranet and IAM</text>
 </svg>
