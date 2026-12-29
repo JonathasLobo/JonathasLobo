@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Dorminou, jogo da Tupixel Studios. Jogar de graça no itch.io">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b33"/></linearGradient>
+<linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="898" height="278" rx="16" fill="url(#g)" stroke="#30363d"/>
+<text x="32" y="46" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="26" fill="#e6edf3" font-weight="700">Projeto em destaque</text>
+<rect x="32" y="58" width="48" height="4" rx="2" fill="#22d3ee"/>
+<g transform="rotate(-10 86 166)"><rect x="52" y="100" width="68" height="132" rx="10" fill="#f8fafc"/><path d="M62 166h48" stroke="#475569" stroke-width="3"/><circle cx="70" cy="118" r="6" fill="#1e1b4b"/><circle cx="102" cy="148" r="6" fill="#1e1b4b"/><circle cx="70" cy="184" r="6" fill="#1e1b4b"/><circle cx="86" cy="199" r="6" fill="#1e1b4b"/><circle cx="102" cy="214" r="6" fill="#1e1b4b"/></g>
+<g transform="rotate(9 166 170)"><rect x="132" y="104" width="68" height="132" rx="10" fill="#f8fafc"/><path d="M142 170h48" stroke="#475569" stroke-width="3"/><circle cx="166" cy="137" r="6" fill="#1e1b4b"/><circle cx="150" cy="188" r="6" fill="#1e1b4b"/><circle cx="182" cy="188" r="6" fill="#1e1b4b"/><circle cx="150" cy="218" r="6" fill="#1e1b4b"/><circle cx="182" cy="218" r="6" fill="#1e1b4b"/></g>
+<text x="260" y="122" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="34" fill="#e6edf3" font-weight="700">Dorminou</text>
+<text x="260" y="152" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" fill="#a78bfa" >Tupixel Studios · meu estúdio independente</text>
+<text x="260" y="184" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" fill="#c9d1d9" >Dominó brasileiro com peças de poderes especiais,</text>
+<text x="260" y="208" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" fill="#c9d1d9" >modo história e multiplayer local e online.</text>
+<rect x="260" y="224" width="196" height="36" rx="8" fill="url(#a)"/>
+<text x="358" y="248" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="17" fill="#0d1117" text-anchor="middle" font-weight="700">Jogar de graça ↗</text>
+<text x="472" y="247" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="15" fill="#9da7b3" >Pré-alpha</text>
+</svg>
